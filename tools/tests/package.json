@@ -4,6 +4,6 @@
   "type": "module",
   "description": "Browser checks for the find3r fork: headless Chromium through playwright-core, run by hand against a served copy.",
   "devDependencies": {
-    "playwright-core": "1.63.0"
+    "playwright-core": "1.66.1"
   }
 }
