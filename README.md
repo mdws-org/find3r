@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/mdws-org/find3r/badge)](https://scorecard.dev/viewer/?uri=github.com/mdws-org/find3r)
+
 # find3r, a fork
 
 A fork of [find3r](https://find3r.app/), Snowfro's static onchain file browser: a wallet address or ENS name in, folders of apps, Art Blocks artworks and ABX collections out, all read from public JSON-RPC endpoints. No backend, no wallet connection. This copy runs at https://find3r.thebenmeadows.com/.
@@ -25,6 +27,7 @@ python3 -m http.server 8080 --bind 127.0.0.1
 - `ens.js`: ENS resolution through the Universal Resolver (CCIP-Read included), shared with the ENS code on thebenmeadows.com.
 - `names.js`: the ENS name labels next to addresses.
 - `theme.js`, `theme-dark.css`: the light and dark theme.
+- `404.html`: the page for an address with no file behind it. Cloudflare Pages serves it with status 404; without a top-level `404.html`, Pages answers every unknown address with the home page and status 200.
 - `AGENTS.md`, `llms.txt`, `agent/`, `spec/`: upstream's guide and recovery tools for agents, unchanged.
 
 ## Credits and license
@@ -33,4 +36,4 @@ find3r is by Snowfro (Erick Calderon). The upstream files carry no license file 
 
 ## Problems
 
-Problems with this copy go to [issues](https://github.com/mdws-org/find3r/issues), not to find3r.
+Problems with this copy go to [issues](https://github.com/mdws-org/find3r/issues), not to find3r. Report a security problem privately instead, as `SECURITY.md` describes.
